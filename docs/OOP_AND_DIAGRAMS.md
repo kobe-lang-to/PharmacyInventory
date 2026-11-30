@@ -13,7 +13,7 @@ classDiagram
         +deactivate() void
         +hasRole(string role) bool
     }
-    class Medicin {
+    class MedicinE {
         -string name
         -decimal unit_price
         -bool requires_prescription
